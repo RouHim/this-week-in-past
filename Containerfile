@@ -6,7 +6,7 @@
 # Pinned to the build platform: the merged file is target-independent, so buildx generates it once
 # for all target images instead of once per platform (three of them under QEMU).
 # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
-FROM --platform=$BUILDPLATFORM docker.io/alpine:3.24 AS geodata
+FROM --platform=$BUILDPLATFORM docker.io/alpine:3.25 AS geodata
 RUN apk add --no-cache bash curl unzip
 COPY .container/build-geodata.sh /build-geodata.sh
 RUN bash /build-geodata.sh /geodata.txt
