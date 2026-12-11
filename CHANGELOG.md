@@ -1,3 +1,5 @@
+## [4.1.12](https://github.com/RouHim/this-week-in-past/compare/4.1.11...4.1.12) (2026-12-11)
+
 ## [4.1.11](https://github.com/RouHim/this-week-in-past/compare/4.1.10...4.1.11) (2026-11-28)
 
 ## [4.1.10](https://github.com/RouHim/this-week-in-past/compare/4.1.9...4.1.10) (2026-11-25)
