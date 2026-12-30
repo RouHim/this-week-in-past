@@ -35,7 +35,7 @@ include_dir = "0.7.4" # explicit for clarity; also transitive via from-directory
 tokio = { version = "1.53", features = ["sync"] }
 
 [target.'cfg(target_env = "musl")'.dependencies]
-mimalloc = "0.1.43"
+mimalloc = "3.0.0"
 
 [dev-dependencies]
 assertor = "0.0.4"
